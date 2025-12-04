@@ -9279,17 +9279,17 @@
         onHeaderCellBulid: null
     };
     $.ligerDefaults.GridString = {
-        errorMessage: '发生错误',
-        pageStatMessage: '显示从{from}到{to}，总 {total} 条 。每页显示：{pagesize}',
-        pageTextMessage: 'Page',
-        loadingMessage: '加载中...',
-        findTextMessage: '查找',
-        noRecordMessage: '没有符合条件的记录存在',
-        isContinueByDataChanged: '数据已经改变,如果继续将丢失数据,是否继续?',
-        cancelMessage: '取消',
-        saveMessage: '保存',
-        applyMessage: '应用',
-        draggingMessage: '{count}行'
+       errorMessage: 'Đã xảy ra lỗi',
+pageStatMessage: 'Hiển thị từ {from} đến {to}, tổng số {total} mục. Hiển thị trên mỗi trang: {pagesize}',
+pageTextMessage: 'Trang',
+loadingMessage: 'Đang tải...',
+findTextMessage: 'Tìm',
+noRecordMessage: 'Không tồn tại bản ghi phù hợp',
+isContinueByDataChanged: 'Dữ liệu đã thay đổi. Nếu tiếp tục, bạn sẽ mất dữ liệu. Bạn có muốn tiếp tục không?',
+cancelMessage: 'Hủy',
+saveMessage: 'lưu',
+applyMessage: 'Áp dụng',
+dragMessage: '{count} hàng'
     };
 
     $.ligerDefaults.Grid_columns = {
